@@ -1,0 +1,195 @@
+@import url('https://use.fontawesome.com/releases/v5.15.4/css/all.css');
+
+/*--Main Container--*/
+:root {
+  --primary: #0081D0;
+  --secondary: #344451;
+  --success: #28a745;
+  --info: #17a2b8;
+  --warning: #ffc107;
+  --danger: #dc3545;
+  --light: #B5740C;
+  --lightgreen: #209F2E;
+  --darkbg: #171717;
+  --black: #00162A;
+  --dark: #00162A;
+  --navlink: var(--dark);
+  --navlinkhover: var(--primary);
+  --navcollapse: var(--primary);
+  --navtitle: var(--secondary);
+  --navbutton: var(--primary);
+  --playfair: "Playfair Display", serif;
+  --mulish:"Mulish", sans-serif;
+  --geist:"Geist", sans-serif;
+}
+
+html {
+  background: #fff;
+}
+
+body {
+  min-width: 320px;
+  font: 16px/1.56 var(--mulish);
+  color: var(--dark);
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--headingfont);
+}
+
+#wrapper {
+  position: relative;
+  height: 100%;
+  min-height: 600px;
+}
+
+.resize-active .hold {
+  transition: none !important;
+}
+
+input:focus,
+textarea:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+a{
+  color: var(--primary);
+  text-decoration: none;
+}
+.btn {
+  padding: 20px 30px;
+  line-height: 30px;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: 700;
+  @media screen and (max-width: 1199px) {
+    padding: 10px 20px;
+     font-size: 15px;
+  }
+  @media screen and (max-width: 767px) {
+    padding: 10px 20px;
+  }
+
+  &-info {
+    background: var(--info);
+    border-color: var(--info);
+  }
+
+  &-primary {
+    background: linear-gradient(262.5deg, #0081D0 5.08%, #004E84 94.26%);
+    border: 0.5px solid #FFFFFF;
+    border-radius: 60px;
+    background-size: 200% 200%;
+    transition: background-position 0.5s ease-in-out;
+    &:hover {
+      background-position: 100% 100%;
+    }
+  }
+
+  &-secondary {
+    background: var(--secondary);
+    border-color: var(--secondary);
+    color: #0B0B0B;
+  }
+
+  &-light {
+    background: var(--light);
+    border-color: var(--light);
+    border-radius: 10px;
+
+    &:hover {
+      background: #fff;
+      border-color: var(--light);
+      color: var(--light) !important;
+    }
+  }
+
+  &-default {
+    background: var(--primary);
+    border-color: var(--primary);
+    border-radius: 10px;
+    color: #fff;
+
+    &:hover {
+      background: var(--light);
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+  }
+
+  &-dark {
+    background: var(--dark);
+    border-color: var(--dark);
+  }
+}
+
+.bg {
+  &-info {
+    background: var(--info) !important;
+  }
+
+  &-primary {
+    background: var(--primary) !important;
+  }
+
+  &-secondary {
+    background: var(--secondary) !important;
+  }
+
+  &-success {
+    background: var(--success) !important;
+  }
+
+  &-light {
+    background: var(--light) !important;
+  }
+
+  &-warning {
+    background: var(--warning) !important;
+  }
+
+  &-dark {
+    background: var(--dark) !important;
+  }
+
+  &-darkblue {
+    background: var(--darkblue) !important;
+  }
+}
+
+.text {
+  &-info {
+    color: var(--info) !important;
+  }
+
+  &-primary {
+    color: var(--primary) !important;
+  }
+
+  &-secondary {
+    color: var(--secondary) !important;
+  }
+
+  &-success {
+    color: var(--success) !important;
+  }
+
+  &-light {
+    color: var(--light) !important;
+  }
+
+  &-dark {
+    color: var(--dark) !important;
+  }
+
+  &-warning {
+    color: var(--danger) !important;
+  }
+}

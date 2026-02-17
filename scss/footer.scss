@@ -1,0 +1,84 @@
+#footer{
+    background:#fff url(../images/bg-footer.jpg) no-repeat 0 0;
+    padding-top: 160px;
+    color: #222222;
+    overflow: hidden;
+    font-size: 14px;
+    
+    @media (min-width: 1199px) {
+        padding-top: 210px;
+        font-size: 16px;
+    }
+    @media (max-width: 991px) {
+        text-align: center;
+    }
+    @media (min-width: 1300px) {
+        padding-top: 210px;
+    }
+    .upper-footer{
+        border-bottom: 1px solid #D9D9D9;
+        padding-bottom: 70px;
+    }
+    .mid-footer{
+        padding-top: 45px;
+        font-size: 18px;
+        font-family: var(--mulish);
+        padding-bottom: 50px;
+        @media (max-width: 1199px) {
+            font-size: 14px;
+        }
+        h3{
+             font-size: 26px;
+            font-weight: 700;
+            font-family: var(--geist);
+            text-transform: uppercase;
+            margin: 0 0 35px;
+        }
+        ul{
+            li{
+                margin: 0 0 6px;
+                a{
+                    color: #222222;
+                    text-decoration: none;
+                }
+            }
+        }
+    }
+    .needhelp-section{
+        .text{
+            max-width: 100%;
+            width: 900px;
+        }
+        h2{
+           font-size: clamp(30px, 5vw, 100px);
+            font-weight: 900;
+            font-family: var(--geist);
+            text-transform: uppercase;
+        }
+        img{          
+            box-shadow: 0px 15px 42px rgba(1, 163, 236, 0.5);
+            border-radius: 50%;
+             width: clamp(120px, 12vw, 191px);
+        }
+    }
+    .lower-footer{
+        background: var(--primary);
+        padding:27px 0;
+        border-top: 1px solid rgba(255,255,255,0.2);
+        color: #fff;
+         @media (max-width: 991px) {
+            width: 100%;
+            padding:20px 0;
+        }
+    }
+}
+ .footer-text{
+    font-size: 16px;
+    font-weight: 600;
+    font-family: var(--mulish);
+    text-align: justify;
+    color: #00162A;
+    @media (max-width:991px) {
+        font-size: 12px;
+    }
+}
